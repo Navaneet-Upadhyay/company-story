@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Company Story | FileSure</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h2>FileSure</h2>
+    </header>
+
+    <main>
+      <section class="company-header">
+        <h1 id="company-name">Loading...</h1>
+        <p>Explore the company's journey through its official filings.</p>
+      </section>
+
+      <nav class="tabs">
+        <button class="tab active" data-tab="overview">Overview</button>
+
+        <button class="tab" data-tab="financials">Financials</button>
+
+        <button class="tab" data-tab="directors">Directors</button>
+
+        <button class="tab" data-tab="filings">Filings</button>
+      </nav>
+
+      <section id="overview" class="tab-content active">
+        <h2>Company Overview</h2>
+        <div class="recent-filings">
+          <h2>Recent Filings</h2>
+          <div id="recent-filings-list"></div>
+        </div>
+        <div class="summary-cards">
+          <div class="summary-card">
+            <h3>Total Filings</h3>
+            <p id="total-filings">0</p>
+          </div>
+
+          <div class="summary-card">
+            <h3>Latest Filing</h3>
+            <p id="latest-filing">-</p>
+          </div>
+
+          <div class="summary-card">
+            <h3>Filing Types</h3>
+            <p id="filing-types">0</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="financials" class="tab-content">
+        <h2>Financial Performance</h2>
+
+        <div class="chart-container">
+          <h3>Revenue Trend</h3>
+          <canvas id="revenue-chart"></canvas>
+        </div>
+
+        <div class="chart-container">
+          <h3>Profit Trend</h3>
+          <canvas id="profit-chart"></canvas>
+        </div>
+
+        <div class="chart-container">
+          <h3>Revenue vs Profit</h3>
+          <canvas id="combined-chart"></canvas>
+        </div>
+      </section>
+
+      <section id="directors" class="tab-content">
+        <h2>Company Directors</h2>
+
+        <div id="directors-list" class="directors-grid"></div>
+      </section>
+
+      <section id="filings" class="tab-content">
+        <h2>Filing History</h2>
+
+        <div class="filing-controls">
+          <input
+            type="text"
+            id="search-filings"
+            placeholder="Search filings..."
+          />
+
+          <select id="filter-form">
+            <option value="all">All Filing Types</option>
+          </select>
+        </div>
+
+        <div id="all-filings-list"></div>
+      </section>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
