@@ -24,12 +24,15 @@ The project presents company information, financial performance, directors, and 
 ### Overview
 ![Overview](screenshots/overview.png)
 
-### Financial Performance
+## Financial Performance
 
+### Revenue Trend
 ![Revenue Trend](screenshots/financials1.png)
 
+### Profit Trend
 ![Profit Trend](screenshots/financials2.png)
 
+### Revenue vs Profit
 ![Revenue vs Profit](screenshots/financials3.png)
 
 ### Directors
