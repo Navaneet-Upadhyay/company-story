@@ -25,7 +25,9 @@ The project presents company information, financial performance, directors, and 
 ![Overview](screenshots/overview.png)
 
 ### Financial Performance
-![Financials](screenshots/financials1.png)(screenshots/financials2.png)(screenshots/financials3.png)
+![Financials](screenshots/financials1.png)
+![Profit Trend](screenshots/financials2.png)
+![Revenue vs Profit](screenshots/financials3.png)
 
 ### Directors
 ![Directors](screenshots/directors.png)
